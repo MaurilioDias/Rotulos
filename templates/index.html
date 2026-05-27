@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Rótulos</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="layout-topbar">
+        <h1>Gerador de Rótulos</h1>
+    </div>
+
+    <p>Sistema de emissão de rótulos PDF.</p>
+
+    <div class="busca">
+        <select
+        class="select_rota"
+        id="select_rota"
+        name="rota"
+        >
+
+            <option value="">Rota</option>
+
+            {% for rota in rotas %}
+                <option value="{{ rota }}">
+                    {{ rota }}
+                </option>
+            {% endfor %}
+
+        </select>
+
+
+        <select
+            class="select_cidade"
+            id="select_cidade"
+            name="cidade"
+            disabled
+        >
+
+            <option value="">Cidade</option>
+
+        </select>
+
+        <button
+            class="custom-btn btn-1"
+            id="btn_limpar"
+        >
+            Limpar Seleção
+        </button>
+
+        <button
+            class="custom-btn btn-2"
+            id="btn_gerar_pdf"
+        >
+            Gerar PDF
+        </button>
+
+        <input
+            type="text"
+            id="input_pesquisa"
+            class="input_pesquisa"
+            placeholder="Pesquisar registro..."
+            disabled
+        >
+
+    </div>
+
+    <!--
+
+
+    <div class="area_pesquisa">
+
+        <input
+            type="text"
+            id="input_pesquisa"
+            class="input_pesquisa"
+            placeholder="Pesquisar registro..."
+            disabled
+        >
+    </div>
+    -->
+
+    <table id="tabela_rotas">
+
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Localização</th>
+                <th>Município</th>
+                <th>Destinatário</th>
+                <th>CEP</th>
+                <th>PDF</th>
+                <th>Remover</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        </tbody>
+
+    </table>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>

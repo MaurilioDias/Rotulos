@@ -1,0 +1,132 @@
+@page {
+    size: A4 portrait;
+    margin: 0;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #DCDCDC;
+    font-family: Arial, sans-serif;
+}
+
+
+.pagina {
+    width: 210mm;
+    height: 297mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ========================= */
+/* RÓTULO */
+/* ========================= */
+
+.rotulo {
+    width: 95%;
+    height: 100mm;
+    border: 1px solid black;
+    margin-top: 5mm;
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ========================= */
+/* TOPO */
+/* ========================= */
+
+.topo {
+    height: 30mm;
+    display: flex;
+    border-bottom: 1px solid black;
+}
+
+
+.logo {
+    width: 15%;
+    border-right: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.unidade {
+    width: 65%;
+    border-right: 1px solid black;
+    padding: 5px;
+}
+
+
+.se {
+    width: 20%;
+    padding: 5px;
+}
+
+
+/* ========================= */
+/* DESTINATÁRIO */
+/* ========================= */
+
+.destinatario {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid black;
+    font-size: 22px;
+}
+
+
+/* ========================= */
+/* BASE */
+/* ========================= */
+
+.base {
+    height: 20mm;
+    display: flex;
+    border-bottom: 1px solid black;
+}
+
+
+.cidade {
+    width: 80%;
+    border-right: 1px solid black;
+    padding: 5px;
+}
+
+
+.rota {
+    width: 20%;
+    padding: 5px;
+    text-align: center;
+}
+
+
+/* ========================= */
+/* RODAPÉ */
+/* ========================= */
+
+.rodape {
+    height: 20mm;
+    display: flex;
+}
+
+
+.cep {
+    width: 20%;
+    border-right: 1px solid black;
+    padding: 5px;
+}
+
+
+.localizacao {
+    width: 80%;
+    padding: 5px;
+    text-align: center;
+}
